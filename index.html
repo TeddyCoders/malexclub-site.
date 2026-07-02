@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Malex Club Site</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,Arial,sans-serif;
+}
+
+body{
+    background:#090909;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+    color:white;
+}
+
+/* Фоновое золотое свечение */
+body::before{
+    content:"";
+    position:absolute;
+    width:700px;
+    height:700px;
+    border-radius:50%;
+    background:radial-gradient(circle,#b88b1f33,transparent 70%);
+    animation:pulse 5s infinite;
+}
+
+@keyframes pulse{
+    50%{
+        transform:scale(1.2);
+        opacity:.6;
+    }
+}
+
+.container{
+    position:relative;
+    text-align:center;
+    z-index:2;
+}
+
+h1{
+    font-size:60px;
+    color:#ffd86b;
+    letter-spacing:4px;
+    text-shadow:
+    0 0 8px #ffd86b,
+    0 0 20px #d8a520,
+    0 0 40px #d8a520;
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:
+        0 0 8px #ffd86b,
+        0 0 20px #d8a520;
+    }
+    to{
+        text-shadow:
+        0 0 12px #ffe08f,
+        0 0 35px gold,
+        0 0 60px gold;
+    }
+}
+
+.subtitle{
+    margin-top:25px;
+    font-size:26px;
+    color:#ffffff;
+}
+
+.desc{
+    margin-top:18px;
+    color:#bdbdbd;
+    font-size:18px;
+    line-height:1.6;
+}
+
+a{
+    display:inline-block;
+    margin-top:45px;
+    padding:16px 42px;
+    border-radius:50px;
+    text-decoration:none;
+    color:#111;
+    background:linear-gradient(45deg,#ffd86b,#c89b19);
+    font-size:20px;
+    font-weight:bold;
+    transition:.3s;
+    box-shadow:0 0 20px rgba(255,215,0,.5);
+}
+
+a:hover{
+    transform:scale(1.06);
+    box-shadow:0 0 35px gold;
+}
+
+.footer{
+    margin-top:45px;
+    color:#666;
+    font-size:15px;
+}
+
+@media(max-width:700px){
+
+h1{
+font-size:38px;
+}
+
+.subtitle{
+font-size:21px;
+}
+
+.desc{
+font-size:16px;
+padding:0 20px;
+}
+
+a{
+font-size:18px;
+padding:14px 34px;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>MALEX CLUB</h1>
+
+<div class="subtitle">
+🚧 Сайт находится в разработке
+</div>
+
+<div class="desc">
+Мы готовим для вас современный сайт.<br>
+Совсем скоро здесь появятся новые сервисы,<br>
+новости проекта и многое другое.
+</div>
+
+<a href="https://t.me/malexix" target="_blank">
+📢 Telegram
+</a>
+
+<div class="footer">
+© 2026 Malex Club. All Rights Reserved.
+</div>
+
+</div>
+
+</body>
+</html>
